@@ -1,0 +1,38 @@
+﻿Finding ID,Finding,Severity,Owner,Opened,Due,Age Days,Status,Root Cause,Estimated Exposure ($)
+F-001,Policy and procedure mismatch,Critical,Cybersecurity,2026-04-27T00:00:00,2026-06-26T00:00:00,58,Open,Management override,1205664
+F-002,Incident notification criteria unclear,Moderate,Federal Programs,2026-05-23T00:00:00,2026-09-20T00:00:00,32,Closed Pending Validation,Resource constraint,1033177
+F-003,Segregation of duties conflict,High,Cybersecurity,2026-03-09T00:00:00,2026-05-08T00:00:00,107,In Progress,Ownership gap,1012116
+F-004,Segregation of duties conflict,High,Supply Chain,2025-08-12T00:00:00,2025-09-11T00:00:00,316,Closed Pending Validation,Ownership gap,974660
+F-005,Backup restore test failed,Low,Information Technology,2026-03-13T00:00:00,2026-04-12T00:00:00,103,Management Review,Process design,1927203
+F-006,Training completion unsupported,Moderate,Quality Assurance,2025-07-14T00:00:00,2025-09-12T00:00:00,345,Open,Ownership gap,1673670
+F-007,OT inventory incomplete,Critical,Finance,2026-05-22T00:00:00,2026-07-21T00:00:00,33,Closed Pending Validation,Tool limitation,817744
+F-008,Contract requirement mapping incomplete,High,Quality Assurance,2026-03-05T00:00:00,2026-05-04T00:00:00,111,Management Review,Ownership gap,995427
+F-009,OT inventory incomplete,High,Finance,2025-10-28T00:00:00,2026-01-26T00:00:00,239,Management Review,Process design,1073231
+F-010,Critical patches overdue,Critical,Federal Programs,2026-01-17T00:00:00,2026-03-18T00:00:00,158,In Progress,Management override,648131
+F-011,QA inspection records lack approval,High,Cybersecurity,2026-04-04T00:00:00,2026-06-03T00:00:00,81,In Progress,Resource constraint,1867653
+F-012,OT inventory incomplete,Moderate,Federal Programs,2025-11-14T00:00:00,2025-12-14T00:00:00,222,In Progress,Tool limitation,2298496
+F-013,Policy and procedure mismatch,Critical,Supply Chain,2026-05-29T00:00:00,2026-08-27T00:00:00,26,Closed Pending Validation,Process design,1929578
+F-014,Backup restore test failed,Critical,Supply Chain,2026-06-02T00:00:00,2026-08-01T00:00:00,22,In Progress,Process design,1219283
+F-015,Policy and procedure mismatch,High,Federal Programs,2025-12-22T00:00:00,2026-02-20T00:00:00,184,Closed Pending Validation,Resource constraint,834451
+F-016,Terminated accounts remain active,High,Human Resources,2026-02-24T00:00:00,2026-06-24T00:00:00,120,Open,Resource constraint,613005
+F-017,Policy and procedure mismatch,Moderate,Finance,2025-11-26T00:00:00,2026-03-26T00:00:00,210,In Progress,Ownership gap,1795255
+F-018,OT inventory incomplete,Moderate,Cybersecurity,2026-04-05T00:00:00,2026-06-04T00:00:00,80,Open,Tool limitation,481744
+F-019,Terminated accounts remain active,High,Information Technology,2026-04-07T00:00:00,2026-05-07T00:00:00,78,Closed Pending Validation,Training deficiency,1228670
+F-020,QA inspection records lack approval,Moderate,Federal Programs,2025-06-07T00:00:00,2025-07-07T00:00:00,382,Management Review,Ownership gap,954324
+F-021,Training completion unsupported,Moderate,Federal Programs,2026-03-31T00:00:00,2026-04-30T00:00:00,85,Management Review,Training deficiency,1657334
+F-022,Critical patches overdue,High,Supply Chain,2026-01-31T00:00:00,2026-04-01T00:00:00,144,Open,Training deficiency,1721384
+F-023,QA inspection records lack approval,Moderate,Quality Assurance,2025-12-23T00:00:00,2026-04-22T00:00:00,183,In Progress,Management override,2491240
+F-024,Incident notification criteria unclear,Critical,Federal Programs,2026-02-01T00:00:00,2026-03-03T00:00:00,143,Open,Process design,1507707
+F-025,Policy and procedure mismatch,High,Information Technology,2025-09-11T00:00:00,2025-11-10T00:00:00,286,Open,Training deficiency,2251859
+F-026,Critical patches overdue,Low,Cybersecurity,2026-03-19T00:00:00,2026-06-17T00:00:00,97,Management Review,Tool limitation,1148638
+F-027,Segregation of duties conflict,Critical,Supply Chain,2026-04-29T00:00:00,2026-06-28T00:00:00,56,In Progress,Ownership gap,718784
+F-028,Incident notification criteria unclear,Low,Cybersecurity,2026-04-18T00:00:00,2026-05-18T00:00:00,67,In Progress,Resource constraint,1753049
+F-029,Contract requirement mapping incomplete,Low,Supply Chain,2026-04-24T00:00:00,2026-05-24T00:00:00,61,Management Review,Resource constraint,2183241
+F-030,Contract requirement mapping incomplete,Critical,Information Technology,2025-07-08T00:00:00,2025-09-06T00:00:00,351,Management Review,Tool limitation,343018
+F-031,Training completion unsupported,Low,Finance,2026-01-26T00:00:00,2026-03-27T00:00:00,149,Management Review,Tool limitation,2049704
+F-032,Segregation of duties conflict,Moderate,Federal Programs,2026-04-26T00:00:00,2026-06-25T00:00:00,59,Management Review,Process design,339462
+F-033,Contract requirement mapping incomplete,Moderate,Finance,2026-01-30T00:00:00,2026-05-30T00:00:00,145,Management Review,Management override,1532239
+F-034,Training completion unsupported,Critical,Federal Programs,2025-10-25T00:00:00,2026-01-23T00:00:00,242,Closed Pending Validation,Management override,2229180
+F-035,Policy and procedure mismatch,Moderate,Information Technology,2026-05-02T00:00:00,2026-06-01T00:00:00,53,Management Review,Management override,1778438
+F-036,QA inspection records lack approval,Critical,Supply Chain,2026-03-30T00:00:00,2026-06-28T00:00:00,86,Closed Pending Validation,Tool limitation,1320411
+F-037,Segregation of duties conflict,Moderate,Quality Assurance,2026-05-08T00:00:00,2026-06-07T00:00:00,47,Closed Pending Validation,Training deficiency,2135517

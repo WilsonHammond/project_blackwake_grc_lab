@@ -1,0 +1,21 @@
+﻿Obligation ID,Framework / Requirement,Purpose,Scope,Applicability,Official Source
+OBL-001,NIST Cybersecurity Framework 2.0,Voluntary executive cybersecurity risk framework,Enterprise,Adopted internal framework,https://www.nist.gov/cyberframework
+OBL-002,NIST SP 800-37 Rev. 2,Risk Management Framework,Federal systems and CUI enclave,Contract and program specific,https://csrc.nist.gov/pubs/sp/800/37/r2/final
+OBL-003,NIST SP 800-53 Rev. 5,Security and privacy control catalog,Federal and enterprise control design,Adopted and contract specific,https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+OBL-004,NIST SP 800-53A Rev. 5,Control assessment procedures,Internal audit and federal assessment,Adopted assessment method,https://csrc.nist.gov/pubs/sp/800/53/a/r5/final
+OBL-005,CMMC Program,Assessment requirements for FCI and CUI,Federal Mission Support,Level 2 target,https://dodcio.defense.gov/CMMC/
+OBL-006,ISO/IEC 27001:2022,Information security management system,Enterprise and Fleet Technology,Certification target,https://www.iso.org/standard/27001
+OBL-007,ISO 9001:2015,Quality management system,Maritime Construction and Repair,Certified quality system target,https://www.iso.org/standard/62085.html
+OBL-008,COSO Internal Control,"Internal control over operations, reporting, compliance",Finance and enterprise governance,Adopted internal model,https://www.coso.org/guidance-on-ic
+OBL-009,DFARS 252.204-7012,Safeguarding covered defense information and cyber incident reporting,Federal contracts,Contract specific,https://www.acquisition.gov/dfars/252.204-7012-safeguarding-covered-defense-information-and-cyber-incident-reporting.
+OBL-010,NIST SP 800-171 Rev. 3,Protection of CUI in nonfederal systems,CUI enclave and subcontractors,Contract specific,https://csrc.nist.gov/pubs/sp/800/171/r3/final
+OBL-011,American Bureau of Shipping Rules,Classification and vessel quality requirements,Commercial vessel projects,Project specific,https://ww2.eagle.org/en/rules-and-resources/rules-and-guides.html
+OBL-012,Lloyd's Register Rules,Classification and technical requirements,Commercial vessel projects,Project specific,https://www.lr.org/en/knowledge/lloyds-register-rules/
+OBL-013,OSHA General Industry and Maritime,Worker safety obligations,Shipyard and logistics,Applicable,https://www.osha.gov/maritime
+OBL-014,Federal Acquisition Regulation,Federal contracting obligations,Federal Mission Support,Contract specific,https://www.acquisition.gov/browse/index/far
+OBL-015,International Traffic in Arms Regulations,Controlled defense articles and technical data,Federal and engineering programs,Applicability review required,https://www.pmddtc.state.gov/ddtc_public
+OBL-016,Export Administration Regulations,Export controlled items and technology,Engineering and supply chain,Applicability review required,https://www.bis.gov/regulations
+OBL-017,State privacy and breach notification laws,Personal information protection and notification,"Human Resources, customers, vendors",Jurisdiction specific,Legal counsel validation required
+OBL-018,Contractual Service Level Agreements,"Availability, response, recovery and reporting",Fleet Technology and customers,Contract specific,Contract repository
+OBL-019,Cyber Insurance Conditions,"Security controls, notification and cooperation",Enterprise,Policy specific,Insurance policy
+OBL-020,Records Retention and Legal Hold,"Preservation, disposal and discovery",Enterprise,Policy and matter specific,Legal records schedule

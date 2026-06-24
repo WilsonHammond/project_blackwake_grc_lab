@@ -1,0 +1,41 @@
+﻿Data ID,Data Asset,Classification,Owner,Systems,Retention,Primary Controls,Primary Risk
+DATA-001,Employee payroll and banking data,Restricted,Finance and HR,HarborPay; Mariner ERP,7 years,"Encryption, MFA, access review","Privacy breach, fraud"
+DATA-002,Controlled Unclassified Information,CUI,Federal Programs,Federal Secure Hosting; SharePoint enclave,Contract specific,"CMMC controls, encryption, logging","Contract loss, national security impact"
+DATA-003,Vessel engineering drawings,Confidential,Engineering,Engineering document system,Life of vessel plus 10 years,"Access control, revision control","Design theft, quality failure"
+DATA-004,Welding and NDT records,Confidential,Quality Assurance,QA Harbor SharePoint,Life of vessel plus 10 years,"Document control, approvals","Acceptance failure, rework"
+DATA-005,Customer telemetry,Restricted,Fleet Technology Services,FleetSight; Azure Data Lake,5 years,"Encryption, segmentation, monitoring","Customer harm, contractual exposure"
+DATA-006,Accounts payable and vendor banking,Restricted,Finance,Mariner ERP,7 years,"Dual approval, vendor verification",Payment fraud
+DATA-007,Legal matters and investigations,Restricted,Legal,Contract Lifecycle Manager,Legal hold dependent,"Need to know, legal hold","Privilege waiver, litigation harm"
+DATA-008,Security logs,Confidential,Cybersecurity,Sentinel SIEM,18 months,"Integrity controls, restricted access","Detection failure, evidence loss"
+DATA-009,Maintenance dataset 9,Confidential,Quality Assurance,Mariner ERP,3 years,Encryption and logging,Operational disruption
+DATA-010,Operations dataset 10,Confidential,Supply Chain,Mariner ERP,7 years,Access control,Quality failure
+DATA-011,Training dataset 11,Internal,Information Technology,Warehouse Management System,3 years,Access control,Operational disruption
+DATA-012,Safety dataset 12,Confidential,Operations,Microsoft 365 Tenant,3 years,Access control,Privacy exposure
+DATA-013,Customer dataset 13,Restricted,Information Technology,Warehouse Management System,Contract specific,Approval workflow,Privacy exposure
+DATA-014,Maintenance dataset 14,Restricted,Information Technology,Microsoft 365 Tenant,3 years,Approval workflow,Quality failure
+DATA-015,Customer dataset 15,Internal,Finance,QA Harbor SharePoint,3 years,Encryption and logging,Quality failure
+DATA-016,Operations dataset 16,Internal,Finance,QA Harbor SharePoint,3 years,Retention review,Operational disruption
+DATA-017,Supplier dataset 17,Confidential,Operations,Microsoft 365 Tenant,3 years,Access control,Quality failure
+DATA-018,Maintenance dataset 18,Internal,Quality Assurance,Azure Data Lake,Contract specific,Access control,Quality failure
+DATA-019,Maintenance dataset 19,Restricted,Quality Assurance,Mariner ERP,Contract specific,Encryption and logging,Quality failure
+DATA-020,Inventory dataset 20,Confidential,Finance,Azure Data Lake,7 years,Access control,Operational disruption
+DATA-021,Supplier dataset 21,Internal,Information Technology,Warehouse Management System,Contract specific,Retention review,Operational disruption
+DATA-022,Supplier dataset 22,Restricted,Information Technology,Microsoft 365 Tenant,5 years,Approval workflow,Financial error
+DATA-023,Inventory dataset 23,Confidential,Operations,Microsoft 365 Tenant,7 years,Approval workflow,Operational disruption
+DATA-024,Supplier dataset 24,Restricted,Supply Chain,QA Harbor SharePoint,3 years,Approval workflow,Privacy exposure
+DATA-025,Maintenance dataset 25,Internal,Information Technology,Mariner ERP,5 years,Retention review,Financial error
+DATA-026,Maintenance dataset 26,Internal,Finance,Azure Data Lake,Contract specific,Encryption and logging,Operational disruption
+DATA-027,Customer dataset 27,Internal,Supply Chain,Warehouse Management System,7 years,Approval workflow,Financial error
+DATA-028,Safety dataset 28,Restricted,Supply Chain,Warehouse Management System,3 years,Access control,Privacy exposure
+DATA-029,Safety dataset 29,Restricted,Human Resources,Mariner ERP,7 years,Retention review,Financial error
+DATA-030,Maintenance dataset 30,Internal,Operations,Azure Data Lake,3 years,Approval workflow,Financial error
+DATA-031,Customer dataset 31,Confidential,Quality Assurance,Warehouse Management System,7 years,Encryption and logging,Financial error
+DATA-032,Safety dataset 32,Restricted,Finance,Warehouse Management System,7 years,Retention review,Financial error
+DATA-033,Maintenance dataset 33,Internal,Quality Assurance,Mariner ERP,Contract specific,Approval workflow,Quality failure
+DATA-034,Operations dataset 34,Internal,Finance,Microsoft 365 Tenant,Contract specific,Retention review,Financial error
+DATA-035,Inventory dataset 35,Internal,Quality Assurance,Microsoft 365 Tenant,3 years,Access control,Privacy exposure
+DATA-036,Customer dataset 36,Restricted,Supply Chain,QA Harbor SharePoint,7 years,Retention review,Privacy exposure
+DATA-037,Supplier dataset 37,Confidential,Operations,Azure Data Lake,3 years,Access control,Financial error
+DATA-038,Supplier dataset 38,Confidential,Operations,QA Harbor SharePoint,3 years,Encryption and logging,Privacy exposure
+DATA-039,Customer dataset 39,Confidential,Finance,Warehouse Management System,5 years,Retention review,Operational disruption
+DATA-040,Customer dataset 40,Internal,Operations,QA Harbor SharePoint,3 years,Access control,Privacy exposure

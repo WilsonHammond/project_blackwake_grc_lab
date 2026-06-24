@@ -1,0 +1,19 @@
+Repository name:
+project_blackwake_grc_lab
+
+Repository description:
+Enterprise Governance, Risk, and Compliance simulation integrating finance, personnel, technology, quality assurance, audit, vendors, contracts, and business continuity.
+
+Suggested topics:
+grc
+cybersecurity
+risk-management
+compliance
+iso-27001
+nist-csf
+nist-rmf
+cmmc
+internal-audit
+business-continuity
+third-party-risk
+quality-assurance

@@ -1,0 +1,64 @@
+﻿System ID,System Name,Purpose,Hosting,Criticality,Owner,Data Classification,RTO Hours,RPO Hours,Users,MFA,Logging,Backup Status,Last Assessment,High Vulnerabilities,Lifecycle Status,Risk Flags
+SYS-001,Mariner ERP,ERP,On premises,Critical,Finance,Restricted,4,1,350,Yes,None,Validated,2026-05-01T00:00:00,4,Production,Logging gap
+SYS-002,HarborHR,HRIS,SaaS,High,Human Resources,Internal,12,4,41,Yes,Centralized,Configured not tested,2024-10-22T00:00:00,5,Production,Assessment overdue
+SYS-003,HarborPay,Payroll,SaaS,Critical,Finance,Restricted,4,1,148,No,Centralized,Failed restore test,2024-07-16T00:00:00,2,Under remediation,MFA gap; Recovery evidence failed; Assessment overdue
+SYS-004,QA Harbor SharePoint,QA workflow,Microsoft 365,Critical,Quality Assurance,Internal,4,1,116,Yes,Centralized,Failed restore test,2025-10-27T00:00:00,6,Under remediation,Recovery evidence failed
+SYS-005,FleetSight,Fleet telemetry,Cloud,Critical,Fleet Technology Services,Internal,4,1,133,Yes,Centralized,Not applicable,2024-04-29T00:00:00,0,Production,Assessment overdue
+SYS-006,Azure Data Lake,Analytics data lake,Cloud,Critical,Data Analytics,CUI,4,1,106,No,Centralized,Validated,2024-08-23T00:00:00,8,Under remediation,MFA gap; Assessment overdue
+SYS-007,Bastion Active Directory,Identity directory,Hybrid,Critical,Information Technology,Restricted,4,1,383,No,Centralized,Failed restore test,2024-09-25T00:00:00,3,Production,MFA gap; Recovery evidence failed; Assessment overdue
+SYS-008,Microsoft 365 Tenant,Collaboration,SaaS,Critical,Information Technology,CUI,4,1,154,Yes,Centralized,Validated,2026-01-09T00:00:00,7,Production,
+SYS-009,Sentinel SIEM,Security monitoring,Cloud,Critical,Cybersecurity,Restricted,4,1,469,Yes,Centralized,Configured not tested,2024-08-23T00:00:00,5,Legacy,Assessment overdue
+SYS-010,Orion Backup Vault,Backup and recovery,Hybrid,Critical,Information Technology,Restricted,4,1,897,No,Centralized,Validated,2026-04-21T00:00:00,2,Production,MFA gap
+SYS-011,Yard Production Scheduler,Production scheduling,On premises,Critical,Production,Restricted,4,1,689,Yes,Centralized,Configured not tested,2025-04-27T00:00:00,0,Production,Assessment overdue
+SYS-012,Warehouse Management System,Warehouse operations,Cloud,High,Industrial Logistics,Restricted,12,4,145,Yes,Centralized,Not applicable,2026-01-24T00:00:00,1,Production,
+SYS-013,Contract Lifecycle Manager,Contracts,SaaS,High,Legal,CUI,12,4,1091,Yes,Centralized,Failed restore test,2024-05-09T00:00:00,3,Production,Recovery evidence failed; Assessment overdue
+SYS-014,Customer Portal,External portal,Cloud,High,Customer Success,Restricted,12,4,869,No,Partial,Validated,2024-06-18T00:00:00,0,Production,MFA gap; Assessment overdue
+SYS-015,Supplier Portal,Supplier collaboration,Cloud,High,Supply Chain,Internal,12,4,948,Yes,Centralized,Validated,2026-01-05T00:00:00,6,Legacy,
+SYS-016,Atlas Ops 16,Asset management,SaaS,High,Operations,Confidential,12,4,373,Yes,Centralized,Validated,2025-08-30T00:00:00,8,Production,
+SYS-017,Atlas Ops 17,Training,SaaS,Low,Information Technology,Internal,120,72,948,Yes,Centralized,Validated,2024-05-15T00:00:00,2,Production,Assessment overdue
+SYS-018,Mariner Control 18,Training,On premises,Moderate,Finance,CUI,48,24,847,Yes,Centralized,Failed restore test,2026-01-23T00:00:00,0,Production,Recovery evidence failed
+SYS-019,Triton Docs 19,Training,Hybrid,High,Operations,Internal,12,4,91,No,Centralized,Validated,2025-03-18T00:00:00,7,Production,Assessment overdue
+SYS-020,Harbor Docs 20,Maintenance,Hybrid,Moderate,Operations,Restricted,48,24,645,Yes,Centralized,Validated,2024-12-27T00:00:00,1,Production,Assessment overdue
+SYS-021,Triton Insight 21,Training,Hybrid,Moderate,Human Resources,Internal,48,24,596,Yes,Centralized,Validated,2026-05-02T00:00:00,2,Production,
+SYS-022,Mariner Track 22,Maintenance,On premises,Low,Operations,Internal,120,72,790,Yes,Centralized,Validated,2024-11-24T00:00:00,1,Production,Assessment overdue
+SYS-023,Triton Connect 23,Training,Cloud,Low,Quality Assurance,Internal,120,72,819,Yes,Centralized,Validated,2024-04-19T00:00:00,1,Under remediation,Assessment overdue
+SYS-024,Harbor Connect 24,Training,On premises,Low,Finance,CUI,120,72,561,Yes,Centralized,Configured not tested,2024-04-21T00:00:00,2,Production,Assessment overdue
+SYS-025,Triton Track 25,Maintenance,On premises,Low,Finance,Confidential,120,72,324,Yes,Centralized,Not applicable,2025-04-19T00:00:00,2,Legacy,Assessment overdue
+SYS-026,Bastion Track 26,Project tracking,SaaS,Low,Quality Assurance,Internal,120,72,362,Yes,Centralized,Validated,2025-05-13T00:00:00,3,Production,Assessment overdue
+SYS-027,Triton Track 27,Project tracking,Hybrid,Moderate,Operations,Confidential,48,24,993,Yes,Centralized,Failed restore test,2024-07-31T00:00:00,2,Production,Recovery evidence failed; Assessment overdue
+SYS-028,Bastion Track 28,Customer support,On premises,Low,Finance,Restricted,120,72,423,Yes,Centralized,Validated,2024-06-13T00:00:00,0,Production,Assessment overdue
+SYS-029,Atlas Docs 29,Training,Hybrid,High,Information Technology,Restricted,12,4,773,Yes,Centralized,Validated,2024-04-26T00:00:00,2,Production,Assessment overdue
+SYS-030,Bastion Connect 30,Asset management,Hybrid,High,Federal Programs,CUI,12,4,90,Yes,None,Validated,2024-07-28T00:00:00,6,Production,Assessment overdue
+SYS-031,Atlas Track 31,Asset management,Cloud,Moderate,Quality Assurance,CUI,48,24,842,Yes,None,Validated,2025-03-21T00:00:00,1,Legacy,Assessment overdue
+SYS-032,Atlas Connect 32,Customer support,Hybrid,Low,Quality Assurance,Confidential,120,72,1075,Yes,Centralized,Validated,2024-09-22T00:00:00,3,Production,Assessment overdue
+SYS-033,Beacon Insight 33,Maintenance,Hybrid,High,Federal Programs,CUI,12,4,74,Yes,Centralized,Configured not tested,2025-11-19T00:00:00,7,Under remediation,
+SYS-034,Harbor Ops 34,Maintenance,On premises,Low,Federal Programs,CUI,120,72,1055,Yes,Centralized,Validated,2026-04-19T00:00:00,1,Production,
+SYS-035,Bastion Insight 35,Project tracking,Hybrid,Low,Federal Programs,Internal,120,72,483,Yes,Centralized,Validated,2025-09-09T00:00:00,0,Legacy,
+SYS-036,Beacon Connect 36,Document management,Cloud,Moderate,Human Resources,CUI,48,24,115,No,Centralized,Validated,2025-12-04T00:00:00,3,Production,MFA gap
+SYS-037,Beacon Control 37,Maintenance,On premises,Moderate,Operations,Confidential,48,24,630,Yes,Local only,Configured not tested,2024-04-30T00:00:00,0,Production,Assessment overdue
+SYS-038,Bastion Ops 38,Document management,Hybrid,High,Quality Assurance,Restricted,12,4,466,Yes,Centralized,Validated,2024-12-29T00:00:00,2,Production,Assessment overdue
+SYS-039,Beacon Docs 39,Project tracking,Cloud,Moderate,Federal Programs,CUI,48,24,424,No,Centralized,Validated,2025-11-16T00:00:00,0,Under remediation,MFA gap
+SYS-040,Bastion Docs 40,Customer support,Hybrid,Moderate,Federal Programs,CUI,48,24,491,Yes,None,Configured not tested,2024-05-29T00:00:00,1,Production,Assessment overdue
+SYS-041,Beacon Docs 41,Reporting,Cloud,Moderate,Federal Programs,Restricted,48,24,1036,Yes,Centralized,Validated,2025-09-05T00:00:00,2,Legacy,
+SYS-042,Triton Connect 42,Project tracking,On premises,High,Operations,Internal,12,4,765,Yes,Centralized,Validated,2025-04-07T00:00:00,8,Production,Assessment overdue
+SYS-043,Beacon Docs 43,Asset management,SaaS,Moderate,Operations,CUI,48,24,943,No,Centralized,Validated,2026-03-12T00:00:00,2,Under remediation,MFA gap
+SYS-044,Mariner Ops 44,Reporting,Cloud,Moderate,Operations,Confidential,48,24,770,Yes,Local only,Validated,2024-11-19T00:00:00,3,Under remediation,Assessment overdue
+SYS-045,Mariner Docs 45,Training,SaaS,High,Information Technology,Confidential,12,4,579,Yes,Centralized,Configured not tested,2025-08-11T00:00:00,0,Under remediation,
+SYS-046,Bastion Track 46,Project tracking,Cloud,Low,Quality Assurance,Confidential,120,72,257,Yes,Centralized,Configured not tested,2025-07-13T00:00:00,3,Under remediation,
+SYS-047,Triton Track 47,Maintenance,Hybrid,Moderate,Human Resources,CUI,48,24,256,No,Centralized,Not applicable,2024-05-04T00:00:00,2,Under remediation,MFA gap; Assessment overdue
+SYS-048,Bastion Track 48,Training,Hybrid,High,Quality Assurance,Internal,12,4,101,Yes,Centralized,Validated,2025-02-23T00:00:00,0,Production,Assessment overdue
+SYS-049,Triton Ops 49,Project tracking,SaaS,Low,Federal Programs,CUI,120,72,464,No,Local only,Validated,2025-09-19T00:00:00,3,Production,MFA gap
+SYS-050,Triton Ops 50,Maintenance,On premises,Moderate,Quality Assurance,Restricted,48,24,388,Yes,Centralized,Validated,2026-01-28T00:00:00,3,Legacy,
+SYS-051,Triton Docs 51,Project tracking,On premises,Moderate,Operations,Restricted,48,24,221,Yes,Centralized,Validated,2026-04-20T00:00:00,2,Production,
+SYS-052,Mariner Docs 52,Training,Cloud,Moderate,Information Technology,CUI,48,24,534,Yes,Centralized,Validated,2024-11-08T00:00:00,1,Under remediation,Assessment overdue
+SYS-053,Mariner Control 53,Maintenance,SaaS,Low,Information Technology,Internal,120,72,799,Yes,Centralized,Validated,2024-12-02T00:00:00,0,Production,Assessment overdue
+SYS-054,Harbor Insight 54,Training,SaaS,Moderate,Human Resources,CUI,48,24,304,Yes,Centralized,Validated,2024-06-29T00:00:00,3,Production,Assessment overdue
+SYS-055,Harbor Connect 55,Project tracking,On premises,Moderate,Federal Programs,Internal,48,24,289,Yes,Centralized,Not applicable,2026-03-11T00:00:00,1,Production,
+SYS-056,Triton Track 56,Project tracking,On premises,Moderate,Information Technology,Internal,48,24,237,Yes,Partial,Validated,2024-09-06T00:00:00,3,Production,Assessment overdue
+SYS-057,Mariner Insight 57,Document management,Cloud,High,Finance,Confidential,12,4,398,Yes,Centralized,Validated,2024-04-23T00:00:00,6,Production,Assessment overdue
+SYS-058,Harbor Control 58,Training,Hybrid,Low,Human Resources,Restricted,120,72,403,Yes,Centralized,Validated,2025-11-27T00:00:00,2,Production,
+SYS-059,Mariner Insight 59,Document management,On premises,Moderate,Federal Programs,CUI,48,24,140,Yes,Centralized,Validated,2024-06-12T00:00:00,1,Under remediation,Assessment overdue
+SYS-060,Bastion Control 60,Document management,Cloud,Moderate,Human Resources,Confidential,48,24,214,Yes,Centralized,Failed restore test,2025-08-21T00:00:00,0,Under remediation,Recovery evidence failed
+SYS-061,Beacon Ops 61,Training,Cloud,High,Information Technology,Restricted,12,4,128,Yes,Centralized,Validated,2024-05-17T00:00:00,6,Production,Assessment overdue
+SYS-062,Beacon Insight 62,Asset management,Hybrid,Moderate,Information Technology,Confidential,48,24,337,No,Centralized,Validated,2024-11-24T00:00:00,3,Production,Assessment overdue
+SYS-063,Beacon Insight 63,Document management,On premises,High,Finance,CUI,12,4,857,Yes,Centralized,Validated,2025-10-12T00:00:00,7,Production,

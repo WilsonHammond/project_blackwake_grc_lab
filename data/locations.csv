@@ -1,0 +1,6 @@
+﻿Location ID,Location,City,Primary Functions,Employees,Contractors,Principal Risks,Tier
+LOC-001,Panama City Headquarters and Shipyard,"Panama City, FL","Headquarters, shipyard, QA, engineering, corporate services",610,72,"Hurricane, industrial safety, OT outage, quality failure",Tier 1
+LOC-002,Fleet Technology Office,"Panama City Beach, FL","Software, cloud operations, analytics, customer support",125,20,"Cloud outage, data leakage, talent concentration",Tier 2
+LOC-003,Federal Programs Office,"Pensacola, FL","Federal mission support, aviation logistics, training",190,28,"CUI exposure, contract performance, clearance dependency",Tier 1
+LOC-004,Industrial Logistics Center,"Jacksonville, FL","Warehousing, transportation, fleet, inventory",195,18,"Supply chain disruption, hazardous materials, fraud",Tier 1
+LOC-005,Executive and Finance Office,"Atlanta, GA","Finance, legal, HR, executive administration",60,8,"Financial reporting, payroll fraud, key person dependency",Tier 2

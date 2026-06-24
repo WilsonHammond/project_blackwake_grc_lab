@@ -1,0 +1,21 @@
+﻿Warning ID,Domain,Condition,Severity,Target,Owner,Evidence
+W-001,Identity,14 separated personnel records retain active accounts,Critical,Immediate,Information Technology,Termination workflow evidence
+W-002,Financial Control,Accounts payable role permits vendor creation and payment,Critical,30 days,Finance,Segregation of duties report
+W-003,Disaster Recovery,Latest restore test failed while executive dashboard remained green,Critical,Immediate,Information Technology,Restore test and dashboard
+W-004,Quality,3 vessel projects use local spreadsheets outside the QA SharePoint workflow,High,45 days,Quality Assurance,Project inspection repositories
+W-005,Audit,11 findings have remained open more than 180 days,High,30 days,Enterprise Risk and Compliance,Finding register
+W-006,Third Party,2 critical technology vendors have expired assurance reports,High,30 days,Supply Chain,Vendor due diligence files
+W-007,OT,58 operational technology assets have not been physically verified,High,60 days,Operations,OT inventory
+W-008,Training,73 active personnel have overdue security awareness training,Moderate,45 days,Human Resources,Learning management report
+W-009,Personnel,17 active personnel have expired background screening,High,30 days,Human Resources,Screening register
+W-010,Access,61 annual access reviews are overdue,High,30 days,Information Technology,Access certification tracker
+W-011,Endpoints,22 endpoints operate unsupported Windows builds,High,30 days,Information Technology,Endpoint inventory
+W-012,Endpoints,41 endpoints lack endpoint detection and response coverage,High,15 days,Cybersecurity,EDR console
+W-013,Vulnerability,72 endpoints exceed patch service level,Moderate,30 days,Information Technology,Patch dashboard
+W-014,Vendor Resilience,Several critical vendors lack validated continuity plans,High,60 days,Supply Chain,Vendor continuity reviews
+W-015,Financial,"Cyber insurance deductible increased to $750,000",Moderate,Budget cycle,Finance,Insurance renewal
+W-016,Strategic,Top 3 contracts produce approximately 39% of annual revenue,High,Strategic planning,Executive,Contract portfolio
+W-017,Workforce,Shipyard overtime exceeds planned labor by 19%,Moderate,90 days,Operations,Payroll and scheduling
+W-018,AI Governance,No technical control prevents CUI submission to public AI tools,Critical,Immediate,Cybersecurity,AI use review
+W-019,Records,Retention rules are undefined for 9 data repositories,Moderate,90 days,Legal,Data inventory
+W-020,Acquisition,Target company cyber and financial due diligence remains incomplete,High,Before close,Legal,Acquisition checklist

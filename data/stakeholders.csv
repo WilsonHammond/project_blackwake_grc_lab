@@ -1,0 +1,26 @@
+﻿Stakeholder ID,Name,Role,Group,Primary Interests,Influence,Risk Impact,Cadence
+STK-001,Elena Ward,Chief Executive Officer,Executive,"Enterprise strategy, IPO readiness, customer confidence",High,High,Monthly
+STK-002,Marcus Hale,Chief Financial Officer,Executive,"Liquidity, margin, financial reporting, insurance",High,High,Weekly
+STK-003,Daniel Kincaid,Chief Operating Officer,Executive,"Production schedules, safety, vessel delivery",High,High,Weekly
+STK-004,Priya Raman,Chief Information Officer,Executive,"Technology reliability, modernization, data",High,High,Weekly
+STK-005,Jonah Mercer,Chief Information Security Officer,Executive,"Cybersecurity, CUI, incident response",High,High,Weekly
+STK-006,Renee Alvarez,General Counsel,Executive,"Legal exposure, contracts, investigations",High,High,Biweekly
+STK-007,Naomi Brooks,Chief Human Resources Officer,Executive,"Workforce, labor, training, succession",High,Medium,Biweekly
+STK-008,Michael Trent,VP Quality and Regulatory,Operations,"Quality systems, class society compliance, audits",High,High,Weekly
+STK-009,Aaron Blake,VP Federal Programs,Operations,"Federal contracts, mission delivery, CUI",High,High,Weekly
+STK-010,Maya Sloan,VP Industrial Logistics,Operations,"Warehouse, fleet, hazardous materials",High,Medium,Weekly
+STK-011,Camille Reed,Director Enterprise Risk and Compliance,Assurance,"ERM, compliance, board reporting",High,High,Weekly
+STK-012,Leslie Park,Director Internal Audit,Assurance,"Independent assurance, findings, audit committee",High,High,Monthly
+STK-013,Owen Price,Director Information Technology,Technology,"Infrastructure, identity, service management",High,High,Daily
+STK-014,Sofia Chen,Director Cloud and Data,Technology,"Cloud platforms, data lake, analytics",High,High,Daily
+STK-015,Harold Quinn,Shipyard General Manager,Operations,"Yard throughput, labor, safety, schedule",High,High,Daily
+STK-016,Tara McNeil,Director Supply Chain,Operations,"Critical suppliers, inventory, procurement",High,Medium,Weekly
+STK-017,Iris Coleman,Controller,Finance,"Close, payroll, accounts payable, controls",High,High,Weekly
+STK-018,Gavin Holt,Director Business Continuity,Risk,"Continuity, crisis management, exercises",Medium,High,Monthly
+STK-019,Dana Flores,Privacy and Records Counsel,Legal,"Privacy, retention, discovery",Medium,High,Monthly
+STK-020,Noah Bennett,Director Physical Security,Security,"Facilities, badges, investigations",Medium,Medium,Weekly
+STK-021,Audit and Risk Committee,Board Committee,Board,"Oversight of risk, audit, cybersecurity, reporting",High,High,Quarterly
+STK-022,Aegis Meridian Capital,Private Equity Sponsor,Investor,"Growth, margin, IPO timetable",High,High,Monthly
+STK-023,US Department of Defense Customers,Customer,External,"Mission performance, CUI safeguarding",High,High,Contractual
+STK-024,Commercial Vessel Customers,Customer,External,"Quality, schedule, acceptance, warranty",High,High,Project based
+STK-025,Employees and Contractors,Workforce,Internal,"Safety, pay, privacy, access, training",High,Medium,Continuous
